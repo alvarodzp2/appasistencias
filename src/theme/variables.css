@@ -1,2 +1,112 @@
-/* For information on how to create your own theme, please see:
-http://ionicframework.com/docs/theming/ */
+/* ================== MODO CLARO ================== */
+:root {
+  --ion-color-primary: #3880ff;
+  --ion-color-primary-rgb: 56,128,255;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-shade: #3171e0;
+  --ion-color-primary-tint: #4c8dff;
+
+  --ion-color-secondary: #3dc2ff;
+  --ion-color-tertiary: #5260ff;
+
+  --ion-color-success: #2dd36f;
+  --ion-color-warning: #ffc409;
+  --ion-color-danger: #eb445a;
+
+  --ion-background-color: #ffffff;
+  --ion-text-color: #000000;
+
+  --app-overlay: rgba(0,0,0,0.15);
+  --glass-bg: rgba(255,255,255,0.14);
+  --glass-border: rgba(255,255,255,0.25);
+  --input-bg: rgba(255,255,255,0.18);
+}
+
+/* ================== MODO OSCURO ================== */
+html.dark {
+  --ion-background-color: #121212 !important;
+  --ion-text-color: #ffffff !important;
+
+  --ion-color-primary: #bb86fc !important;
+  --ion-color-secondary: #03dac6 !important;
+  --ion-color-tertiary: #6b78ff !important;
+
+  --ion-color-success: #42d77d !important;
+  --ion-color-warning: #ffd534 !important;
+  --ion-color-danger: #ff556e !important;
+
+  --app-overlay: rgba(0,0,0,0.45);
+  --glass-bg: rgba(0,0,0,0.28);
+  --glass-border: rgba(255,255,255,0.16);
+  --input-bg: rgba(255,255,255,0.08);
+}
+
+/* Aplicar fondo y texto a IonContent dinámicamente */
+ion-content {
+  --background: var(--ion-background-color) !important;
+  color: var(--ion-text-color) !important;
+}
+
+/* Mejorar toolbars y headers en oscuro */
+html.dark ion-toolbar {
+  --background: #1a1c20 !important;
+  --color: var(--ion-text-color) !important;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+/* ================== PREFERENCIAS DEL SISTEMA ================== */
+@media (prefers-color-scheme: dark) {
+  html:not(.dark) {
+    --ion-background-color: #121212 !important;
+    --ion-text-color: #ffffff !important;
+    --ion-color-primary: #bb86fc !important;
+    --ion-color-secondary: #03dac6 !important;
+    --ion-color-tertiary: #6b78ff !important;
+    --ion-color-success: #42d77d !important;
+    --ion-color-warning: #ffd534 !important;
+    --ion-color-danger: #ff556e !important;
+  }
+}
+
+/* === LOGIN STYLES === */
+.page-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* centrado vertical */
+  padding: 20px;
+  background: var(--ion-background-color, #f2f5fa);
+}
+
+.glass-card {
+  width: 100%;
+  max-width: 360px;
+  padding: 30px 20px;
+  border-radius: 18px;
+  background: var(--ion-background-color) !important;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+  text-align: center;
+  color: var(--ion-text-color) !important;
+}
+
+.glass-card img {
+  width: 120px; /* logo más grande */
+  margin-bottom: 20px;
+}
+
+.glass-card h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.form-actions {
+  margin-top: 20px;
+}
+
+.form-actions ion-button {
+  margin-top: 10px;
+  --border-radius: 12px;
+  height: 50px;
+  font-size: 16px;
+}
